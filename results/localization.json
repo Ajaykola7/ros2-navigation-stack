@@ -1,0 +1,2002 @@
+[
+ {
+  "situation": "Known start, then driving",
+  "seed": 1000,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015733671181149295
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1000,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016676582836849883
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1000,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01672760151499668
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1000,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.02245794120166012
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1000,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 3.448544764612556
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1001,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.008539969182764388
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1001,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.008658380471489098
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1001,
+  "found": true,
+  "collided": false,
+  "seconds": 0.9,
+  "median_error": 0.008421275130693866
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1001,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.011945173564182489
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1001,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 8.74741101931717
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1002,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01463334510503568
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1002,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014678497799855377
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1002,
+  "found": true,
+  "collided": false,
+  "seconds": 3.5,
+  "median_error": 0.015434772689780277
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1002,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.016369361840518862
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1002,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 4.711284991412224
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1003,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.03412508204839719
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1003,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.033517197220066776
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1003,
+  "found": true,
+  "collided": false,
+  "seconds": 3.6,
+  "median_error": 0.03334891468733632
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1003,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.008524199790341695
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1003,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.97767978551731
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1004,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014314158623651842
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1004,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014642203682840017
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1004,
+  "found": true,
+  "collided": false,
+  "seconds": 21.400000000000002,
+  "median_error": 0.014192310397510682
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1004,
+  "found": true,
+  "collided": false,
+  "seconds": 4.4,
+  "median_error": 0.0165161187922958
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1004,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.343218901175399
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1005,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016330020436541137
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1005,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01519515872283886
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1005,
+  "found": true,
+  "collided": false,
+  "seconds": 3.0,
+  "median_error": 0.01564470542544183
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1005,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014920818059168846
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1005,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.959495071273558
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1006,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.010573595699550088
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1006,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.008756090072167488
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1006,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.011037649005870034
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1006,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.01329237632448719
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1006,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 16.27513677934746
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1007,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015252268539731407
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1007,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.0169537700060366
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1007,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016453149839139345
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1007,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.016224807683097295
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1007,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.017919415848557
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1008,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.018791134689004042
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1008,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.018211930488264323
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1008,
+  "found": true,
+  "collided": false,
+  "seconds": 14.3,
+  "median_error": 0.019494494471209045
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1008,
+  "found": true,
+  "collided": false,
+  "seconds": 4.800000000000001,
+  "median_error": 0.014101447619535957
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1008,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.894093106450995
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1009,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01746466783342215
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1009,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.017847692932728296
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1009,
+  "found": true,
+  "collided": false,
+  "seconds": 6.300000000000001,
+  "median_error": 0.016341525662929776
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1009,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.006708513852785614
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1009,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 4.50564614170697
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1010,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.021025303391700726
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1010,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.02194967162785242
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1010,
+  "found": true,
+  "collided": false,
+  "seconds": 2.3000000000000003,
+  "median_error": 0.021594967218696776
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1010,
+  "found": true,
+  "collided": false,
+  "seconds": 0.1,
+  "median_error": 0.012991523357674308
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1010,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.089583901558546
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1011,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013977623067814283
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1011,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013283235939811238
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1011,
+  "found": true,
+  "collided": false,
+  "seconds": 0.8,
+  "median_error": 0.014720635581925661
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1011,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014707440599712428
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1011,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 11.346864768845878
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1012,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.012597593997740877
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1012,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.012380692743511171
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1012,
+  "found": true,
+  "collided": false,
+  "seconds": 0.8,
+  "median_error": 0.010920026970736466
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1012,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.012793499575988354
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1012,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 8.714320859228867
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1013,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01252289941576441
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1013,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01259409940382428
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1013,
+  "found": true,
+  "collided": false,
+  "seconds": 7.1000000000000005,
+  "median_error": 0.01173832082570983
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1013,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.013347091703906338
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1013,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.502197768147738
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1014,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01728172019026076
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1014,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017872712403278007
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1014,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015354529252993267
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1014,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.010226839093469
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1014,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.454215883930141
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1015,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.012404722793895612
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1015,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014445739789493327
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1015,
+  "found": true,
+  "collided": false,
+  "seconds": 5.0,
+  "median_error": 0.01421400154112372
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1015,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.016911846265685156
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1015,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 8.30451778691766
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1016,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015929725970762816
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1016,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01546952707377141
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1016,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013619375417510186
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1016,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.012757848940430281
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1016,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.031136576066528
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1017,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.012270938670024737
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1017,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.011452095138573006
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1017,
+  "found": true,
+  "collided": false,
+  "seconds": 8.3,
+  "median_error": 0.01209077942767697
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1017,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.008616021129310272
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1017,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 4.687351134971154
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1018,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014855576139563838
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1018,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015599643385221832
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1018,
+  "found": true,
+  "collided": false,
+  "seconds": 8.0,
+  "median_error": 0.015354224301973708
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1018,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014624931667616177
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1018,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.677574872955963
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1019,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013959072537995859
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1019,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014294072029732586
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1019,
+  "found": true,
+  "collided": false,
+  "seconds": 1.6,
+  "median_error": 0.013901721397617344
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1019,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014849406737026
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1019,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 9.308055078789309
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1020,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.019243847888270483
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1020,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.018999939821793432
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1020,
+  "found": true,
+  "collided": false,
+  "seconds": 1.1,
+  "median_error": 0.013261725062190357
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1020,
+  "found": true,
+  "collided": false,
+  "seconds": 0.8,
+  "median_error": 0.020546242872088373
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1020,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.973328072152068
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1021,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.020837230964141293
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1021,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.0216895044520825
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1021,
+  "found": true,
+  "collided": false,
+  "seconds": 3.9000000000000004,
+  "median_error": 0.0209141941454268
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1021,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.015944417528692287
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1021,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 13.09409807849896
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1022,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013389678273528074
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1022,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014976268611142821
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1022,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014585496059600269
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1022,
+  "found": true,
+  "collided": false,
+  "seconds": 0.4,
+  "median_error": 0.020812905664849238
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1022,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 16.512838478173457
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1023,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01715628607911176
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1023,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017517646064125147
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1023,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017138350572744383
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1023,
+  "found": true,
+  "collided": false,
+  "seconds": 0.6000000000000001,
+  "median_error": 0.013661941991191584
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1023,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.865536481155472
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1024,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.0084562927442777
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1024,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.010236691839368737
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1024,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.00921199251664121
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1024,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014837353593344923
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1024,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 4.641257917210239
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1025,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.008684818858470014
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1025,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.008629019448142042
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1025,
+  "found": true,
+  "collided": false,
+  "seconds": 2.8000000000000003,
+  "median_error": 0.00979192839240864
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1025,
+  "found": true,
+  "collided": false,
+  "seconds": 4.0,
+  "median_error": 0.009585270255960586
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1025,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 8.89452479985
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1026,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014677700091486764
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1026,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014929641707632519
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1026,
+  "found": true,
+  "collided": false,
+  "seconds": 6.300000000000001,
+  "median_error": 0.01612093319831196
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1026,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.010030986351013394
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1026,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 16.10078644360739
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1027,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.012308320779176107
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1027,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.011272953126523553
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1027,
+  "found": true,
+  "collided": false,
+  "seconds": 2.5,
+  "median_error": 0.010919108038400946
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1027,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.015846371914998866
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1027,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 14.08221669598596
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1028,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01918169597832492
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1028,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.018242466338801666
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1028,
+  "found": true,
+  "collided": false,
+  "seconds": 0.5,
+  "median_error": 0.018203748155871717
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1028,
+  "found": true,
+  "collided": false,
+  "seconds": 0.1,
+  "median_error": 0.01518372959053614
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1028,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.259293634505966
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1029,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.0160400251041471
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1029,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016412502088750246
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1029,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015840321561290883
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1029,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.015781630299947703
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1029,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.7379678901681945
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1030,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.018260957740660774
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1030,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01748649839092533
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1030,
+  "found": true,
+  "collided": false,
+  "seconds": 24.200000000000003,
+  "median_error": 0.021477798593078294
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1030,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014626002365170242
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1030,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 2.1979810739369716
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1031,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016781057401292793
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1031,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016215043379141616
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1031,
+  "found": true,
+  "collided": false,
+  "seconds": 0.8,
+  "median_error": 0.017463387798559132
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1031,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.0179832334328706
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1031,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.824782807700537
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1032,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01832327840971737
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1032,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.019637748679665633
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1032,
+  "found": true,
+  "collided": false,
+  "seconds": 25.3,
+  "median_error": 0.019367331014268446
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1032,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.01661120292201123
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1032,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 9.807788527584876
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1033,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016640008445208576
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1033,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01705398368457487
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1033,
+  "found": true,
+  "collided": false,
+  "seconds": 6.800000000000001,
+  "median_error": 0.016707136322611518
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1033,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.014709741165391978
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1033,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.019170816012769
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1034,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014900362112242282
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1034,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015521301045307315
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1034,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01476504138019329
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1034,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.016360375858678226
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1034,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.27131013534546
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1035,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01793509543042773
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1035,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01714850087671317
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1035,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017922814627947675
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1035,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.01666206876636537
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1035,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 9.971165354080423
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1036,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017295406916626427
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1036,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017231360890906627
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1036,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016450480810446325
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1036,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.01604642433572709
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1036,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 7.878531235162141
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1037,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.009949343357667437
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1037,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.009203560787936667
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1037,
+  "found": true,
+  "collided": false,
+  "seconds": 1.8,
+  "median_error": 0.009529345398935136
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1037,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.009500159414533145
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1037,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 8.084857010124644
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1038,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.022104968006662243
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1038,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.022082588235910888
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1038,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.021959369500822095
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1038,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.01901118054367451
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1038,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 13.464840562519
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1039,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01662638171777838
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1039,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014101095197812625
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1039,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015060670109161456
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1039,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.02350927985781838
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1039,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 12.161204761682889
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1040,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013057888518685636
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1040,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013335269724259951
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1040,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.0127882569916551
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1040,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014515924441926807
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1040,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 11.933571071869027
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1041,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.017469089116038693
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1041,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01709350762777892
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1041,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01596435291602635
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1041,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.006063826713824701
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1041,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.571722529005044
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1042,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.014772926136671891
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1042,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013176717757910763
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1042,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013642089845207695
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1042,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.018783400086131517
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1042,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 5.55245013493183
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1043,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016214589203705207
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1043,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.016111019423032637
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1043,
+  "found": true,
+  "collided": false,
+  "seconds": 24.400000000000002,
+  "median_error": 0.01548459791304509
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1043,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.018688079586499783
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1043,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 13.33118052271643
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1044,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.022928843170075063
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1044,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.02297278633635843
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1044,
+  "found": true,
+  "collided": false,
+  "seconds": 1.5,
+  "median_error": 0.020698114865838363
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1044,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.014429459369644192
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1044,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.362019213996333
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1045,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01792581009319847
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1045,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01617399880276607
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1045,
+  "found": true,
+  "collided": false,
+  "seconds": 3.2,
+  "median_error": 0.016275882286259688
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1045,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.013286630837623836
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1045,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.12342163207844
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1046,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015864499201860477
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1046,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015074880759687197
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1046,
+  "found": true,
+  "collided": false,
+  "seconds": 3.8000000000000003,
+  "median_error": 0.015595648319518415
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1046,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.017625538344846578
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1046,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 21.472781230754876
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1047,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.013709370010978678
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1047,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01011504915405028
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1047,
+  "found": true,
+  "collided": false,
+  "seconds": 4.7,
+  "median_error": 0.014406674271299984
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1047,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.013123652554145344
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1047,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.232318910446914
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1048,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01658246229724524
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1048,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01653229086816517
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1048,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.01600235972131036
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1048,
+  "found": true,
+  "collided": false,
+  "seconds": 0.30000000000000004,
+  "median_error": 0.01512894680811974
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1048,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 6.6535066072085085
+ },
+ {
+  "situation": "Known start, then driving",
+  "seed": 1049,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015659888701417986
+ },
+ {
+  "situation": "Unknown start, anywhere on the map",
+  "seed": 1049,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015607590820302338
+ },
+ {
+  "situation": "Unknown start, first guesses simply scattered",
+  "seed": 1049,
+  "found": true,
+  "collided": false,
+  "seconds": 0.0,
+  "median_error": 0.015511607531273796
+ },
+ {
+  "situation": "Picked up and moved after 20 s",
+  "seed": 1049,
+  "found": true,
+  "collided": false,
+  "seconds": 0.2,
+  "median_error": 0.013412101851074719
+ },
+ {
+  "situation": "Picked up and moved, recovery switched off",
+  "seed": 1049,
+  "found": false,
+  "collided": false,
+  "seconds": 59.900000000000006,
+  "median_error": 10.47457979155222
+ }
+]
