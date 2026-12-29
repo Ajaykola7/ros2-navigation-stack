@@ -60,7 +60,7 @@ People in the simulator stop rather than walk into the robot, but do not walk ar
 
 - **Predictive control is much safer** than following the planned path with an emergency stop: 2 collisions instead of 17, in about the same time. Comparing trip by trip, that is not chance (p = 0.0002 for arriving).
 - **Predicting where people will walk may help a little more,** with 2 collisions instead of 5, but on 200 trips that could still be luck (p = 0.18). It is also more careful, and takes 3 s longer on average.
-- **It keeps up easily.** The robot decides 10 times a second, and one step of the full system takes 4 ms (median) on an Apple M3 Pro, 99% of them under 26 ms.
+- **It keeps up easily.** The robot decides 10 times a second, and one step of the full system takes 4 ms (median) on a laptop, 99% of them under 26 ms.
 
 Reproduce this with `python3 scripts/benchmark.py navigation --runs 200`, `timing`, and `localization --runs 50` for the table below.
 
